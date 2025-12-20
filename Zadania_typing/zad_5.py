@@ -1,8 +1,9 @@
 # Zadanie 5
 
-def if_inlist(l: list, i: int) -> bool:
-  return True if i in l else False
+def if_inlist(numbers: list, i: int) -> bool:
+    return True if i in numbers else False
 
-l = [1, 2, 3]
-print(if_inlist(l, 3))
-print(if_inlist(l, 4))
+
+numbers_list = [1, 2, 3]
+print(if_inlist(numbers_list, 3))
+print(if_inlist(numbers_list, 4))
